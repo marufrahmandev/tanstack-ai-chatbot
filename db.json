@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "71c2",
+      "title": "New Post",
+      "views": 0
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "Comment for post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "todos": [
+    {
+      "id": "2467",
+      "title": "Complete project report",
+      "completed": false
+    },
+    {
+      "id": "1c66",
+      "title": "New Todo",
+      "completed": false
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
